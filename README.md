@@ -59,13 +59,14 @@ I believe successful projects require a combination of technical understanding, 
 | RooveyLearn | Interactive mobile learning application focused on mangrove ecosystem education. | Flutter, Supabase |
 | Personal Portfolio | Personal platform showcasing projects and professional experiences. | Web Technologies |
 
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aladlhuu-hdp&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=aladlhuu-hdp&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aladlhuu-hdp&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Most Used Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aladlhuu-hdp&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Most Used Languages" />
 
 </div>
 
@@ -73,7 +74,7 @@ I believe successful projects require a combination of technical understanding, 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aladlhuu-hdp&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aladlhuu-hdp&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity" />
 
 </div>
 
