@@ -1,7 +1,7 @@
-# Al Adlhu Sodri Niwrad
-
 <div align="center">
-
+  
+# Al Adlhu Sodri Niwrad
+  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Software+Development;Project+Management;Technology+%26+Innovation;Building+Ideas+into+Solutions)](https://git.io/typing-svg)
 
 Informatics Engineering Student at **Universitas Maritim Raja Ali Haji**
