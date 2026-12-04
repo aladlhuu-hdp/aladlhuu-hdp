@@ -1,111 +1,91 @@
-<p align="center">
-  <img src="./banner.svg" alt="GitHub Banner" width="100%" />
-</p>
+# AL ADLHU SODRI NIWRAD
 
+**Software Development · Project Management · Technology**
 
-## About Me
+Informatics Engineering Student — Universitas Maritim Raja Ali Haji
 
-I'm an Informatics Engineering student with a strong interest in **UI/UX Design** and **Full Stack Web Development**. I enjoy transforming ideas into intuitive, user-centered digital experiences while continuously improving my technical and problem-solving skills.
+Building solutions, managing ideas, and turning projects into impact.
 
-Currently, I am developing my expertise through personal projects, organizational initiatives, and continuous learning.
-
----
-
-## Current Focus
-
-- UI/UX Design
-- Frontend Development with React & Next.js
-- Learning Full Stack Web Development
-- Building responsive and accessible web applications
-- Exploring Open Source
+[GitHub](https://github.com/aladlhuu-hdp) / [Instagram](https://www.instagram.com/aladlhuu/) / [Email](mailto:asodriniwrad@gmail.com)
 
 ---
 
-## Tech Stack
+## About
 
-### Languages
+I'm an Informatics Engineering student at **Universitas Maritim Raja Ali Haji (UMRAH)** interested in software development, technology, and project management.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php" />
-</p>
+My interests extend beyond writing code. I enjoy understanding problems, exploring technical solutions, planning projects, and coordinating people to turn ideas into meaningful outcomes.
 
-### Frameworks & Libraries
+Through academic projects, organizational experiences, and technology communities, I continue developing my technical, analytical, and leadership skills.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,laravel,tailwind" />
-</p>
+## Areas of Interest
 
-### Database
+| Domain | Focus |
+|:--|:--|
+| Software Development | Web Applications, Backend Development, API Integration |
+| Project Management | Project Planning, Team Coordination, Agile Methodologies |
+| Product Development | Product Strategy, Problem Solving, Development Lifecycle |
+| Technology | Artificial Intelligence, Emerging Technologies, Open Source |
+| Leadership | Organizational Development, Collaboration, Strategic Thinking |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,supabase" />
-</p>
+## Technologies
 
-### Tools
+**Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,git,vscode,linux" />
-</p>
+`HTML` `CSS` `JavaScript` `TypeScript` `PHP`
 
----
+**Frameworks & Libraries**
 
-## Featured Projects
+`React` `Next.js` `Laravel` `Tailwind CSS`
 
-| Project | Description |
-|---------|-------------|
-| **MIT Hackathon Website** | Registration platform built with Next.js & Supabase |
-| **HMTI Website** | Official website for HMTI UMRAH |
-| **Personal Portfolio** | Portfolio website showcasing projects and experience |
-| **UI/UX Design Projects** | Interface and user experience case studies created in Figma |
+**Database & Backend**
 
----
+`MySQL` `Supabase`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `VS Code` `Linux` `Figma`
+
+## Selected Projects
+
+| Project | Description | Technologies |
+|:--|:--|:--|
+| MIT Hackathon Website | Web-based registration platform for a technology hackathon. | Next.js, Supabase |
+| HMTI Website | Official website for the Informatics Engineering Student Association at UMRAH. | Web Development |
+| RooveyLearn | Interactive mobile learning application focused on mangrove ecosystem education. | Flutter, Supabase |
+| Personal Portfolio | Personal platform showcasing projects and professional experiences. | Web Technologies |
 
 ## GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aladlhuu-hdp&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aladlhuu-hdp&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aladlhuu-hdp&theme=github-dark&hide_border=true" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aladlhuu-hdp&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aladlhuu-hdp&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Most Used Languages" />
 
-## Contribution Graph
+</div>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aladlhuu-hdp&theme=github-compact&hide_border=true" />
-</p>
+## Contribution Activity
 
----
+<div align="center">
 
-## Currently Learning
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aladlhuu-hdp&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity" />
 
-- Advanced React
-- Next.js
-- Laravel
-- REST API Development
-- Software Architecture
-- UI Design Systems
+</div>
+
+## Currently Exploring
+
+- Software Development Lifecycle
+- Project Management and Agile Methodologies
+- Product Development and Strategy
+- Software Architecture and API Development
+- Artificial Intelligence
+- Open Source Collaboration
 
 ---
 
-## Connect with Me
+<div align="center">
 
-<p align="center">
-  <a href="mailto:asodriniwrad@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
+*Think strategically. Build collaboratively. Deliver meaningfully.*
 
-  <a href="https://www.instagram.com/aladlhuu/">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>"Learning continuously, building consistently."</i>
-</p>
+</div>
