@@ -1,22 +1,26 @@
-# AL ADLHU SODRI NIWRAD
+# Al Adlhu Sodri Niwrad
 
-**Software Development · Project Management · Technology**
+<div align="center">
 
-Informatics Engineering Student — Universitas Maritim Raja Ali Haji
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Software+Development;Project+Management;Technology+%26+Innovation;Building+Ideas+into+Solutions)](https://git.io/typing-svg)
 
-Building solutions, managing ideas, and turning projects into impact.
+Informatics Engineering Student at **Universitas Maritim Raja Ali Haji**
 
-[GitHub](https://github.com/aladlhuu-hdp) / [Instagram](https://www.instagram.com/aladlhuu/) / [Email](mailto:asodriniwrad@gmail.com)
+[GitHub](https://github.com/aladlhuu-hdp) · [Instagram](https://www.instagram.com/aladlhuu/) · [Email](mailto:asodriniwrad@gmail.com)
+
+</div>
 
 ---
 
-## About
+## About Me
 
-I'm an Informatics Engineering student at **Universitas Maritim Raja Ali Haji (UMRAH)** interested in software development, technology, and project management.
+I'm an Informatics Engineering student at **Universitas Maritim Raja Ali Haji (UMRAH)** with an interest in technology, software development, and project management.
 
-My interests extend beyond writing code. I enjoy understanding problems, exploring technical solutions, planning projects, and coordinating people to turn ideas into meaningful outcomes.
+I enjoy exploring how technology can solve real-world problems, developing software solutions, and managing collaborative projects from planning to execution.
 
-Through academic projects, organizational experiences, and technology communities, I continue developing my technical, analytical, and leadership skills.
+Beyond technical development, I'm interested in strategic thinking, team coordination, product development, and organizational growth.
+
+I believe successful projects require a combination of technical understanding, effective communication, and thoughtful execution.
 
 ## Areas of Interest
 
@@ -28,7 +32,7 @@ Through academic projects, organizational experiences, and technology communitie
 | Technology | Artificial Intelligence, Emerging Technologies, Open Source |
 | Leadership | Organizational Development, Collaboration, Strategic Thinking |
 
-## Technologies
+## Technologies & Tools
 
 **Languages**
 
@@ -42,9 +46,9 @@ Through academic projects, organizational experiences, and technology communitie
 
 `MySQL` `Supabase`
 
-**Tools & Platforms**
+**Development Environment**
 
-`Git` `GitHub` `VS Code` `Linux` `Figma`
+`Git` `GitHub` `VS Code` `Linux`
 
 ## Selected Projects
 
@@ -76,9 +80,9 @@ Through academic projects, organizational experiences, and technology communitie
 ## Currently Exploring
 
 - Software Development Lifecycle
-- Project Management and Agile Methodologies
-- Product Development and Strategy
-- Software Architecture and API Development
+- Project Management & Agile Methodologies
+- Product Development & Strategy
+- Software Architecture & API Development
 - Artificial Intelligence
 - Open Source Collaboration
 
